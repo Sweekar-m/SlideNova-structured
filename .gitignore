@@ -1,0 +1,18 @@
+# Data
+data/
+dataset/
+*.csv
+*.json
+
+# Models (optional – keep if NOT using LFS)
+*.h5
+*.pt
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env & logs
+.env
+*.log
